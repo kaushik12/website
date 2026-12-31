@@ -1,7 +1,7 @@
 # Your details
 name: Your Name
 description: Your Name, researcher. One sentence about your work, shown in search results.
-email: # shown under your bio when filled in
+email: # shown under your photo when filled in
 scholar_url: # link to your Google Scholar profile
 
 # Site address: https://kaushik12.github.io/website
@@ -11,7 +11,7 @@ baseurl: /website
 
 # Publications
 scholar:
-  last_name: Name # your last name as written in papers.bib; it is set in italics
+  last_name: Name # your last name as written in papers.bib; it is underlined in the list
   source: ./_bibliography
   bibliography: papers.bib
   bibliography_template: publication

@@ -1,6 +1,6 @@
 ---
 layout: default
-affiliation: Your position at [Your Department, Your University](#)
+affiliation: Your position<br>[Your Department, Your University](#)
 photo: assets/photo.svg
 ---
 
