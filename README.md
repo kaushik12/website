@@ -13,5 +13,5 @@ Every push to `main` publishes the site. This needs one setting, once: Settings 
 
 ## Attributions
 
-Academic webiste template [al-folio](https://github.com/alshedivat/al-folio)
-favicon created by [riajulislam - Flaticon](https://www.flaticon.com/free-icons/desert)
+- Academic website template [al-folio](https://github.com/alshedivat/al-folio)
+- favicon created by [riajulislam - Flaticon](https://www.flaticon.com/free-icons/desert)
