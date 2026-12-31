@@ -1,17 +1,18 @@
 # Your details
-name: Your Name
-description: Your Name, researcher. One sentence about your work, shown in search results.
-email: # shown under your photo when filled in
-scholar_url: # link to your Google Scholar profile
+name: Kaushik S Mohan
+description: Kaushik S Mohan, PhD student. Statistics and Computational Social Science doctoral candidate at New York University.
+email: kaushik.s.mohan [at] nyu [dot] edu
+scholar_url: https://scholar.google.com/citations?user=eoQNeYYAAAAJ
+github_url: https://github.com/kaushik12
 
-# Site address: https://kaushik12.github.io/website
+# Site address: https://kaushik12.github.io/home
 # With your own domain, set url to it and leave baseurl empty.
 url: https://kaushik12.github.io
-baseurl: /website
+baseurl: /home
 
 # Publications
 scholar:
-  last_name: Name # your last name as written in papers.bib; it is underlined in the list
+  last_name: Mohan # your last name as written in papers.bib; it is underlined in the list
   source: ./_bibliography
   bibliography: papers.bib
   bibliography_template: publication
