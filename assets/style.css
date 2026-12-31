@@ -1,0 +1,204 @@
+:root {
+  --text: #18151d;
+  --muted: #6b6b6b;
+  --line: rgba(0, 0, 0, 0.1);
+  --accent: #75140c;
+}
+
+html {
+  scroll-padding-top: 4rem;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font: 1.2rem/1.5 "EB Garamond", Garamond, Georgia, serif;
+}
+
+nav,
+main,
+footer {
+  padding-inline: max(1rem, calc((100% - 1070px) / 2));
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  background: rgba(255, 255, 255, 0.95);
+  border-bottom: 1px solid var(--line);
+  font-size: 1.1rem;
+}
+
+nav a {
+  padding-block: 1rem;
+  color: var(--text);
+}
+
+nav a:hover,
+nav a[aria-current] {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+nav a[aria-current] {
+  font-weight: 700;
+}
+
+h1,
+h2 {
+  margin: 0;
+  line-height: 1.1;
+}
+
+h1 {
+  margin-bottom: 1.25rem;
+  font-size: clamp(2.4rem, 6vw, 3.3rem);
+  font-weight: 400;
+}
+
+h2 {
+  margin-bottom: 1.5rem;
+  font-size: 2.3rem;
+  font-weight: 500;
+}
+
+p {
+  margin: 0 0 0.9rem;
+}
+
+/* About: text on the left, photo and contact links on the right */
+#about {
+  display: grid;
+  grid-template-columns: minmax(0, 640px) 250px;
+  justify-content: space-between;
+  gap: 2rem;
+  padding-block: 5.5rem 2.5rem;
+}
+
+.affiliation {
+  font-size: 1.25rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.affiliation a {
+  border-bottom: 1px solid var(--line);
+  color: inherit;
+}
+
+aside img {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+aside a {
+  display: block;
+  color: inherit;
+  font-size: 1.1rem;
+}
+
+/* Publications: years on the left, papers on the right */
+#publications {
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.years {
+  display: grid;
+  grid-template-columns: 126px minmax(0, 770px);
+}
+
+h2.bibliography {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+}
+
+ol.bibliography {
+  margin: 0 0 0.6rem;
+  padding: 0;
+  list-style: none;
+}
+
+ol.bibliography li {
+  margin-bottom: 1rem;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.title a {
+  color: inherit;
+}
+
+.title small {
+  font-size: 0.85em;
+  font-weight: 400;
+}
+
+.me {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.venue {
+  font-style: italic;
+}
+
+.award {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+details {
+  font-size: 1rem;
+}
+
+summary {
+  width: fit-content;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+footer {
+  margin-top: 5rem;
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 1rem;
+}
+
+@media (max-width: 767px) {
+  #about,
+  .years {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #about {
+    padding-top: 3rem;
+  }
+
+  aside {
+    max-width: 250px;
+  }
+}

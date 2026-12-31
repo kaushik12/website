@@ -1,0 +1,19 @@
+---
+---
+{%- assign link = entry.url -%}
+{%- if link == nil and entry.doi -%}{%- assign link = entry.doi | prepend: "https://doi.org/" -%}{%- endif -%}
+{%- assign venue = entry.journal | default: entry.booktitle | default: entry.school | default: entry.publisher -%}
+<div class="title">
+  {%- if link -%}<a href="{{ link }}">{{ entry.title }}</a>{%- else -%}{{ entry.title }}{%- endif -%}
+  {%- if entry.code %} <small>(<a href="{{ entry.code }}">code</a>)</small>{% endif -%}
+</div>
+<div>
+  {%- for author in entry.author_array -%}
+    {%- capture full %}{{ author.first }} {% if author.prefix and author.prefix != "" %}{{ author.prefix }} {% endif %}{{ author.last }}{% endcapture -%}
+    {%- if author.last == site.scholar.last_name -%}<span class="me">{{ full | strip }}</span>{%- else -%}{{ full | strip }}{%- endif -%}
+    {%- if forloop.rindex == 2 -%}{%- if forloop.length > 2 -%},{%- endif %} and {% elsif forloop.last == false -%}, {% endif -%}
+  {%- endfor -%}
+</div>
+{%- if venue %}<div class="venue">{{ venue }}</div>{% endif -%}
+{%- if entry.award %}<div class="award">{{ entry.award }}</div>{% endif -%}
+{%- if entry.abstract %}<details><summary>Abstract</summary><p>{{ entry.abstract }}</p></details>{% endif -%}

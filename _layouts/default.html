@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.name | escape }}</title>
+    <meta name="description" content="{{ site.description | escape }}">
+    <link rel="canonical" href="{{ '/' | absolute_url }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <a href="#about" aria-current="page">about</a>
+      <a href="#publications">publications</a>
+      <a href="{{ '/assets/cv.pdf' | relative_url }}">cv</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <div>
+          <h1>{{ site.name }}</h1>
+          <div class="affiliation">{{ page.affiliation | markdownify }}</div>
+          {{ content }}
+        </div>
+        <aside>
+          {% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="Portrait of {{ site.name | escape }}">{% endif %}
+          {% if site.email %}<a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
+          {% if site.scholar_url %}<a href="{{ site.scholar_url }}">Google Scholar</a>{% endif %}
+        </aside>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <div class="years">{% bibliography %}</div>
+      </section>
+    </main>
+
+    <footer>&copy; {{ site.time | date: "%Y" }} {{ site.name }}</footer>
+  </body>
+</html>
