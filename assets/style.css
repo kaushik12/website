@@ -1,0 +1,159 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --text: #000;
+  --muted: #6b6b6b;
+  --line: rgba(0, 0, 0, 0.1);
+  --accent: #b509ac;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1c1c1d;
+    --text: #e8e8e8;
+    --muted: #a6a6a6;
+    --line: rgba(255, 255, 255, 0.15);
+    --accent: #2698ba;
+  }
+}
+
+html {
+  scroll-padding-top: 5rem;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 300 1rem/1.6 Roboto, system-ui, sans-serif;
+}
+
+nav,
+main,
+footer {
+  box-sizing: border-box;
+  padding-inline: max(1.25rem, calc((100% - 930px) / 2));
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 1.5rem;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+nav a {
+  padding-block: 1rem;
+  color: var(--text);
+}
+
+nav a:hover {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+main {
+  padding-block: 3rem;
+}
+
+h1,
+h2 {
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.5rem;
+}
+
+h2 {
+  margin: 3rem 0 1rem;
+  font-size: 2rem;
+}
+
+.affiliation p {
+  margin: 0 0 2rem;
+  color: var(--muted);
+}
+
+.bio {
+  display: flow-root;
+}
+
+.bio img {
+  float: right;
+  width: 30%;
+  margin: 0 0 1rem 2rem;
+  border-radius: 4px;
+}
+
+.bio p:first-child {
+  margin-top: 0;
+}
+
+/* Year headings */
+h2.bibliography {
+  margin: 2rem 0 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 1.5rem;
+}
+
+ol.bibliography {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+ol.bibliography li {
+  margin-bottom: 1.25rem;
+}
+
+.title,
+.award {
+  font-weight: 500;
+}
+
+.venue {
+  font-style: italic;
+}
+
+summary {
+  width: fit-content;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+details p {
+  margin: 0.5rem 0 0 1.5rem;
+}
+
+footer {
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 575px) {
+  .bio img {
+    float: none;
+    display: block;
+    width: 60%;
+    margin: 0 auto 1.5rem;
+  }
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ site.name | escape }}</title>
+    <meta name="description" content="{{ site.description | escape }}">
+    <link rel="canonical" href="{{ '/' | absolute_url }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;1,300&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  </head>
+  <body>
+    <nav aria-label="Main">
+      <a href="#about">about</a>
+      <a href="#publications">publications</a>
+      <a href="{{ '/assets/cv.pdf' | relative_url }}">cv</a>
+    </nav>
+
+    <main>
+      <section id="about">
+        <h1>{{ site.name }}</h1>
+        <div class="affiliation">{{ page.affiliation | markdownify }}</div>
+        <div class="bio">
+          {% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="Portrait of {{ site.name | escape }}">{% endif %}
+          <div>
+            {{ content }}
+            {% if site.email or site.scholar_url %}
+              <ul>
+                {% if site.email %}<li><a href="mailto:{{ site.email }}">Email</a></li>{% endif %}
+                {% if site.scholar_url %}<li><a href="{{ site.scholar_url }}">Google Scholar</a></li>{% endif %}
+              </ul>
+            {% endif %}
+          </div>
+        </div>
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        {% bibliography %}
+      </section>
+    </main>
+
+    <footer>&copy; {{ site.time | date: "%Y" }} {{ site.name }}</footer>
+  </body>
+</html>
