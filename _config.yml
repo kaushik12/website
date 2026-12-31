@@ -5,10 +5,9 @@ email: kaushik.s.mohan [at] nyu [dot] edu
 scholar_url: https://scholar.google.com/citations?user=eoQNeYYAAAAJ
 github_url: https://github.com/kaushik12
 
-# Site address: https://kaushik12.github.io/home
-# With your own domain, set url to it and leave baseurl empty.
-url: https://kaushik12.github.io
-baseurl: /website
+# Site address: https://kaushikmohan.org (custom domain, set in GitHub Settings > Pages)
+url: https://kaushikmohan.org
+baseurl: ""
 
 # Publications
 scholar:

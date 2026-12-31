@@ -2,7 +2,7 @@
 
 A one-page [Jekyll](https://jekyllrb.com/) site
 
-Preview locally (Ruby 3.3 or newer) at <http://localhost:4000/home/>:
+Preview locally (Ruby 3.3 or newer) at <http://localhost:4000/>:
 
 ```bash
 bundle install
