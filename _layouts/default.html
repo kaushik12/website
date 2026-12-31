@@ -22,17 +22,22 @@
 
   <main>
     <section id="about">
-      <div>
+      <header>
         <h1>{{ site.name }}</h1>
         <div class="affiliation">{{ page.affiliation | markdownify }}</div>
+      </header>
+      <div>
         {{ content }}
       </div>
       <aside>
         {% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="Portrait of {{ site.name | escape }}">{%
         endif %}
-        {% if site.email %}<a href="mailto:kaushik.s.mohan@nyu.edu">{{ site.email }}</a>{% endif %}
-        {% if site.scholar_url %}<a href="{{ site.scholar_url }}">Google Scholar</a>{% endif %}
-        {% if site.github_url %}<a href="{{ site.github_url }}">GitHub</a>{% endif %}
+        <div class="contact">
+          {% if site.email %}<a href="mailto:kaushik.s.mohan@nyu.edu" title="{{ site.email }}" aria-label="Email">{% include icons/envelope.svg %}</a>{% endif %}
+          {% if site.scholar_url %}<a href="{{ site.scholar_url }}" title="Google Scholar" aria-label="Google Scholar">{% include icons/google-scholar.svg %}</a>{% endif %}
+          {% if site.github_url %}<a href="{{ site.github_url }}" title="GitHub" aria-label="GitHub">{% include icons/github.svg %}</a>{% endif %}
+          {% if site.linkedin_url %}<a href="{{ site.linkedin_url }}" title="LinkedIn" aria-label="LinkedIn">{% include icons/linkedin.svg %}</a>{% endif %}
+        </div>
       </aside>
     </section>
 
