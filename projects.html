@@ -9,7 +9,13 @@ permalink: /projects/
 {% assign projects = site.data.projects | where: "status", status %}
 {% if projects.size > 0 %}
 <section class="projects">
-  <h2>{{ status | capitalize }}</h2>
+  {% if status == "current" %}
+  <h2>Community Involvement</h2>
+  <p class="section-intro">Outside of academia, I volunteer my time to keep public data accessible and mentor students
+    to build a career in social impact.</p>
+  {% else %}
+  <h2>Past Projects</h2>
+  {% endif %}
   {% for project in projects %}
   <article class="project">
     {% if project.img %}
@@ -19,7 +25,8 @@ permalink: /projects/
     {% endif %}
     <div>
       <h3>
-        {% if project.url %}<a href="{{ project.url | escape }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}
+        {% if project.url %}<a href="{{ project.url | escape }}">{{ project.title }}</a>{% else %}{{ project.title }}{%
+        endif %}
       </h3>
       {{ project.description | markdownify }}
     </div>

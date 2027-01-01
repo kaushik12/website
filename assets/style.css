@@ -219,6 +219,12 @@ summary {
   border-top: 1px solid var(--line);
 }
 
+.section-intro {
+  max-width: 640px;
+  margin: -0.75rem 0 2rem;
+  color: var(--muted);
+}
+
 .project {
   display: grid;
   grid-template-columns: 220px minmax(0, 700px);
