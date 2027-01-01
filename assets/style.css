@@ -202,6 +202,50 @@ summary {
   cursor: pointer;
 }
 
+/* Projects: image on the left, title and description on the right */
+.page-title {
+  padding-top: 5.5rem;
+}
+
+.projects {
+  padding-block: 2.5rem 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.project {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 700px);
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.project img,
+.initial {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 6px;
+}
+
+.project img {
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--line);
+}
+
+.initial {
+  display: grid;
+  place-items: center;
+  background: #f5f1ee;
+  color: var(--accent);
+  font-size: 3.3rem;
+}
+
+h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.4rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
 footer {
   margin-top: 5rem;
   padding-block: 1.5rem;
@@ -223,5 +267,18 @@ footer {
   aside {
     max-width: 250px;
     margin-top: 1.5rem;
+  }
+
+  .page-title {
+    padding-top: 3rem;
+  }
+
+  .project {
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .initial {
+    font-size: 2rem;
   }
 }

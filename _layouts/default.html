@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.name | escape }}</title>
-  <meta name="description" content="{{ site.description | escape }}">
-  <link rel="canonical" href="{{ '/' | absolute_url }}">
+  <title>{% if page.title %}{{ page.title | escape }} | {% endif %}{{ site.name | escape }}</title>
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
   <link rel="icon" type="image/png" href="{{ '/assets/natural.png' | relative_url }}">
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400&display=swap">
@@ -15,36 +15,14 @@
 
 <body>
   <nav aria-label="Main">
-    <a href="#about" aria-current="page">about</a>
-    <a href="#publications">publications</a>
+    <a href="{{ '/#about' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>about</a>
+    <a href="{{ '/#publications' | relative_url }}">publications</a>
+    <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>projects</a>
     <a href="{{ '/assets/CV_Kaushik_S_Mohan.pdf' | relative_url }}">cv</a>
   </nav>
 
   <main>
-    <section id="about">
-      <header>
-        <h1>{{ site.name }}</h1>
-        <div class="affiliation">{{ page.affiliation | markdownify }}</div>
-      </header>
-      <div>
-        {{ content }}
-      </div>
-      <aside>
-        {% if page.photo %}<img src="{{ page.photo | relative_url }}" alt="Portrait of {{ site.name | escape }}">{%
-        endif %}
-        <div class="contact">
-          {% if site.email %}<a href="mailto:kaushik.s.mohan@nyu.edu" title="{{ site.email }}" aria-label="Email">{% include icons/envelope.svg %}</a>{% endif %}
-          {% if site.scholar_url %}<a href="{{ site.scholar_url }}" title="Google Scholar" aria-label="Google Scholar">{% include icons/google-scholar.svg %}</a>{% endif %}
-          {% if site.github_url %}<a href="{{ site.github_url }}" title="GitHub" aria-label="GitHub">{% include icons/github.svg %}</a>{% endif %}
-          {% if site.linkedin_url %}<a href="{{ site.linkedin_url }}" title="LinkedIn" aria-label="LinkedIn">{% include icons/linkedin.svg %}</a>{% endif %}
-        </div>
-      </aside>
-    </section>
-
-    <section id="publications">
-      <h2>Publications</h2>
-      <div class="years">{% bibliography %}</div>
-    </section>
+    {{ content }}
   </main>
 
   <footer>&copy; {{ site.time | date: "%Y" }} {{ site.name }}</footer>

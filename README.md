@@ -1,6 +1,11 @@
 # Academic website
 
-A one-page [Jekyll](https://jekyllrb.com/) site
+A small [Jekyll](https://jekyllrb.com/) site
+
+- `index.md`: the bio on the home page
+- `_bibliography/papers.bib`: publications
+- `_data/projects.yml`: the projects page. Add, edit or reorder entries there; images go in `assets/projects/`
+- `_config.yml`: name, contact links and site address
 
 Preview locally (Ruby 3.3 or newer) at <http://localhost:4000/>:
 
