@@ -1,7 +1,7 @@
 ---
 layout: home
 affiliation: PhD student in Statistics and Computational Social Science <br>[Applied Statistics, Social Science, and Humanities, New York University](https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/student-experience/kaushik-mohan)
-photo: assets/Kaushik-Mohan-long.jpg
+photo: assets/Kaushik-Mohan.jpg
 ---
 
 I’m a doctoral student applying machine learning techniques to answer questions in sociology and social policy. I’m currently developing deep learning methods to model categorical sequences, especially aspects of human life, such as career trajectories, family transitions, and interactions with the criminal justice system.
