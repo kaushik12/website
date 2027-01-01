@@ -10,7 +10,7 @@
 
 - title: Data Rescue Project
   url: https://portal.datarescueproject.org
-  img:
+  img: data-rescue-project.png
   status: current
   category: community
   description: >-
@@ -20,7 +20,7 @@
 
 - title: build4good
   url: https://www.build4good.tech/
-  img:
+  img: build4good.png
   status: current
   category: community
   description: >-
@@ -32,7 +32,7 @@
 
 - title: Danish Neighborhood Atlas
   url: https://www.nabolagsatlas.dk/en/about/#hvordan-nabolagene-skabt
-  img:
+  img: danish-neighborhood-atlas.png
   status: past
   category: academic
   description: >-
@@ -42,7 +42,7 @@
 
 - title: Good Job Score
   url: https://goodjobscore.com/
-  img:
+  img: good-job-score.png
   status: past
   category: academic
   description: >-
