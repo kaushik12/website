@@ -220,7 +220,7 @@ summary {
 }
 
 .section-intro {
-  max-width: 640px;
+  max-width: max-content;
   margin: -0.75rem 0 2rem;
   color: var(--muted);
 }
