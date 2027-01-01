@@ -1,0 +1,60 @@
+# The projects page, in the order shown. To add a project, copy an entry.
+#
+#   title        name of the project
+#   url          where the title links to (optional)
+#   img          file name of an image in assets/projects/ (optional; a landscape image, about
+#                800 x 600, works best). Without one, the project's first letter is shown.
+#   status       current or past; decides which group it appears in
+#   category     small label beside the title, such as academic or community (optional)
+#   description  text below the title; Markdown links work
+
+- title: Data Rescue Project
+  url: https://portal.datarescueproject.org
+  img:
+  status: current
+  category: community
+  description: >-
+    The Data Rescue Project is a grassroots volunteer community dedicated to preserving access to
+    public data. I volunteered to build and continue to maintain the portal to make it easier to
+    search and discover rescued datasets.
+
+- title: build4good
+  url: https://www.build4good.tech/
+  img:
+  status: current
+  category: community
+  description: >-
+    build4good, an initiative of New America, is a mentorship program that matches post-secondary
+    students to mission-driven organizations to inspire a network of future leaders to develop
+    socially minded technology and help organizations harness the power of technology for social
+    good. As a member of the advisory board, I help scope projects and mentor students
+    participating in the program.
+
+- title: Danish Neighborhood Atlas
+  url: https://www.nabolagsatlas.dk/en/about/#hvordan-nabolagene-skabt
+  img:
+  status: past
+  category: academic
+  description: >-
+    Part of the team that developed the privacy-preserving spatial units used in the Neighborhood
+    Atlas to explore how various social and economic indicators have evolved in Danish
+    neighborhoods over the past 30 years.
+
+- title: Good Job Score
+  url: https://goodjobscore.com/
+  img:
+  status: past
+  category: academic
+  description: >-
+    Developed an open-source survey-based assessment tool to measure and benchmark job quality in
+    companies used in Private Equity and Impact Investment practice.
+
+- title: Tourism Analysis in Tuscany
+  url: https://github.com/dssg/tuscany-tourism-public
+  img: tuscany-tourism.jpg
+  status: past
+  category: academic
+  description: >-
+    As part of the Data Science for Social Good fellowship in 2018, I had the opportunity to work
+    with the Tourism Department of Tuscany to analyze tourist behaviors in the region and help the
+    agency design and target policies to reduce the negative impacts of over-tourism.

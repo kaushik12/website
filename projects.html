@@ -1,0 +1,31 @@
+---
+layout: default
+title: Projects
+permalink: /projects/
+---
+<h1 class="page-title">Projects</h1>
+{% assign groups = "current,past" | split: "," %}
+{% for status in groups %}
+{% assign projects = site.data.projects | where: "status", status %}
+{% if projects.size > 0 %}
+<section class="projects">
+  <h2>{{ status | capitalize }}</h2>
+  {% for project in projects %}
+  <article class="project">
+    {% if project.img %}
+    <img src="{{ project.img | prepend: '/assets/projects/' | relative_url }}" alt="">
+    {% else %}
+    <div class="initial" aria-hidden="true">{{ project.title | slice: 0 }}</div>
+    {% endif %}
+    <div>
+      <h3>
+        {% if project.url %}<a href="{{ project.url | escape }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}
+        {% if project.category %}<span class="tag">{{ project.category }}</span>{% endif %}
+      </h3>
+      {{ project.description | markdownify }}
+    </div>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+{% endfor %}

@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: home
 affiliation: PhD student in Statistics and Computational Social Science <br>[Applied Statistics, Social Science, and Humanities, New York University](https://steinhardt.nyu.edu/degree/phd-statistics-and-computational-social-science/student-experience/kaushik-mohan)
 photo: assets/Kaushik-Mohan-long.jpg
 ---
