@@ -83,15 +83,19 @@ p {
 /* About: name on top, then the bio with the photo and contact icons beside it */
 #about {
   display: grid;
-  grid-template-columns: minmax(0, 640px) 250px;
+  grid-template-columns: minmax(0, 640px) 320px;
+  grid-template-rows: auto auto 1fr;
   justify-content: space-between;
   column-gap: 2rem;
   padding-block: 5.5rem 2.5rem;
 }
 
 #about header {
+  display: contents;
+}
+
+#about h1 {
   grid-column: 1 / -1;
-  max-width: 640px;
 }
 
 .affiliation {
@@ -106,7 +110,10 @@ p {
 }
 
 aside {
-  margin-top: 0.4rem; /* lines the photo up with the top of the bio's first line */
+  grid-column: 2;
+  grid-row: 2 / 4;
+  margin-top: 0.4rem;
+  /* lines the photo up with the top of the title */
 }
 
 aside img {
@@ -255,6 +262,7 @@ footer {
 }
 
 @media (max-width: 767px) {
+
   #about,
   .years {
     grid-template-columns: minmax(0, 1fr);
@@ -265,6 +273,8 @@ footer {
   }
 
   aside {
+    grid-column: 1;
+    grid-row: auto;
     max-width: 250px;
     margin-top: 1.5rem;
   }
