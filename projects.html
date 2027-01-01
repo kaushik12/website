@@ -20,7 +20,6 @@ permalink: /projects/
     <div>
       <h3>
         {% if project.url %}<a href="{{ project.url | escape }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}
-        {% if project.category %}<span class="tag">{{ project.category }}</span>{% endif %}
       </h3>
       {{ project.description | markdownify }}
     </div>
